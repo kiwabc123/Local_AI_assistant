@@ -66,13 +66,25 @@ Go to http://localhost:5173
 
 ## Features
 
-- ✅ Chat with local AI (Llama 3 via Ollama)
-- ✅ Streaming responses (SSE)
-- ✅ Non-streaming batch mode (toggle with ⚡/📦 buttons)
-- ✅ Chat history saved to localStorage
-- ✅ Clear chat history button
-- ✅ Dark theme UI
-- ✅ Speed test suite (unit test style)
+- [x] Chat with local AI (Llama 3 via Ollama)
+- [x] Streaming responses (SSE)
+- [x] Non-streaming batch mode (toggle with ⚡/📦 buttons)
+- [x] Chat history saved to localStorage
+- [x] Clear chat history button
+- [x] Dark theme UI
+- [x] Speed test suite (unit test style)
+
+## Roadmap
+
+- [x] Basic chat interface
+- [x] Streaming support
+- [x] Speed test suite
+- [ ] Model selector dropdown in UI
+- [ ] Multi-turn conversation context management
+- [ ] Export chat history (JSON / Markdown)
+- [ ] Light theme support
+- [ ] Docker Compose setup for one-command launch
+- [ ] Support for image/multimodal models
 
 ## API Endpoints
 
